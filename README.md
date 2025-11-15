@@ -4,10 +4,6 @@
          
 * 👋 Hi, I’m **@Goghho**
 * 👀 我的爱好 **CS**
-* 🌱 正在学习 **Java C++ Swift**
-* 🌏 使用的浏览器 **Chrome Edge**
-* 👨‍💻 使用的操作系统 **Windows11 Arch Linux**
-* 📫联系方式 **wzkabbmm@gmail.com**
 * 📚 我们可以共同学习一起进步
 <p></p>
 <h3 align="left">使用的工具：</h3>
