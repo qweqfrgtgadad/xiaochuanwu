@@ -4,7 +4,7 @@
          
 * 👋 Hi, I’m **@Goghho**
 * 👀 我的爱好 **CS**    
-* 📚 我们可以共同学习一起进步  w s sb
+* 📚 我们可以共同学习一起进步  
 <p></p>
 <h3 align="left">使用的工具：</h3>
 <p align="left">
