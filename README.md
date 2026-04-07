@@ -2,7 +2,7 @@
 <img align='right' src='https://github.com/xiaochuanwu/xiaochuanwu/blob/main/img/img.JPG' width='400px'>  
 
          
-* 👋 Hi, I’m **@Goghho**
+* 👋 Hi, I’m **@Goghho**  66666
 * 👀 我的爱好 **CS**    
 * 📚 我们可以共同学习一起进步  
 <p></p>
